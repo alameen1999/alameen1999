@@ -204,11 +204,11 @@ An enterprise platform that standardises how AI agents and skills are distribute
 
 ```mermaid
 flowchart LR
-    dev["Developer"] -- "one-command install" --> market["Agent and skill marketplace<br/>vetted, project-scoped"]
+    dev["Developer"] -- one command install --> market["Agent and skill marketplace<br/>vetted and project scoped"]
     market --> agents["Coding agents<br/>such as Claude Code"]
-    agents -- "tool calls, decisions,<br/>approvals, overrides" --> recorder["MCP audit recorder"]
+    agents -- every tool call and approval --> recorder["MCP audit recorder"]
     recorder --> log[("Hash-chained audit log<br/>PostgreSQL")]
-    log --> dash["Dashboards<br/>adoption, tokens, cost, approvals"]
+    log --> dash["Dashboards<br/>adoption and tokens<br/>cost and approvals"]
     keycloak["Keycloak<br/>OIDC and RBAC"] -. guards .-> market
     keycloak -. guards .-> dash
 ```
@@ -277,12 +277,12 @@ A discreet emergency-assistance platform disguised as a multi-service ordering a
 
 ```mermaid
 flowchart LR
-    person["Person at risk"] -- "coded order or silent SOS" --> cover["Cover app<br/>food, grocery, pharmacy, home services"]
-    cover --> live["Gemini Live voice and vision agent<br/>function calling"]
+    person["Person at risk"] -- coded order or silent SOS --> cover["Disguised ordering app<br/>food and grocery<br/>pharmacy and home services"]
+    cover --> live["Gemini Live voice and vision agent<br/>with function calling"]
     live --> incident[("Structured incident<br/>Firebase and Firestore")]
     incident --> responder["Responders"]
-    responder --> maps["Google Maps Platform<br/>location, landmarks, navigation"]
-    live -. "evidence capture" .-> drive["Google Drive"]
+    responder --> maps["Google Maps Platform<br/>location and navigation"]
+    live -. evidence capture .-> drive["Google Drive"]
 ```
 
 </details>
@@ -313,8 +313,8 @@ flowchart LR
     schema --> generate["SQL generation<br/>LangGraph and LiteLLM"]
     generate --> review{"Review and approval"}
     review --> versioned[("Versioned SQL")]
-    versioned --> dbs[("PostgreSQL, MySQL,<br/>SQL Server")]
-    generate -. "live progress, Socket.IO" .-> ui["Admin interface"]
+    versioned --> dbs[("PostgreSQL<br/>MySQL<br/>SQL Server")]
+    generate -. live progress .-> ui["Admin interface<br/>Socket.IO"]
 ```
 
 </details>

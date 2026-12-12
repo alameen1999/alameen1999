@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title">
+<title id="title">Al Ameen technology stack grouped by engineering domain</title>
+<defs><style>.bg{fill:#070d1b}.label{font:500 14px ui-monospace,monospace;fill:#8295b5}.pill{fill:#101c31;stroke:#2a3b59}.txt{font:600 15px system-ui,sans-serif;fill:#e2e8f0}.rail{stroke:#293d5d;stroke-width:2}.a{stroke:#5eead4}.b{stroke:#a78bfa}.c{stroke:#fbbf24}.d{stroke:#60a5fa}</style></defs>
+<rect width="1200" height="330" rx="18" class="bg" stroke="#263858"/>
+<g><text x="45" y="66" class="label">AI &amp; AGENT SYSTEMS</text><path d="M260 60H1150" class="rail a"/>
+<g><rect x="280" y="40" width="125" height="40" rx="20" class="pill a"/><text x="342" y="65" text-anchor="middle" class="txt">LangGraph</text></g>
+<g><rect x="425" y="40" width="184" height="40" rx="20" class="pill a"/><text x="517" y="65" text-anchor="middle" class="txt">Agent Framework</text></g>
+<g><rect x="630" y="40" width="95" height="40" rx="20" class="pill a"/><text x="677" y="65" text-anchor="middle" class="txt">MCP</text></g>
+<g><rect x="746" y="40" width="130" height="40" rx="20" class="pill a"/><text x="811" y="65" text-anchor="middle" class="txt">Azure OpenAI</text></g>
+<g><rect x="897" y="40" width="125" height="40" rx="20" class="pill a"/><text x="959" y="65" text-anchor="middle" class="txt">Gemini</text></g>
+</g>
+<g><text x="45" y="146" class="label">RETRIEVAL &amp; DATA</text><path d="M260 140H1150" class="rail b"/>
+<g><rect x="280" y="120" width="95" height="40" rx="20" class="pill b"/><text x="327" y="145" text-anchor="middle" class="txt">RAG</text></g>
+<g><rect x="395" y="120" width="145" height="40" rx="20" class="pill b"/><text x="467" y="145" text-anchor="middle" class="txt">GraphRAG</text></g>
+<g><rect x="560" y="120" width="135" height="40" rx="20" class="pill b"/><text x="627" y="145" text-anchor="middle" class="txt">Neo4j</text></g>
+<g><rect x="715" y="120" width="150" height="40" rx="20" class="pill b"/><text x="790" y="145" text-anchor="middle" class="txt">PostgreSQL</text></g>
+<g><rect x="885" y="120" width="115" height="40" rx="20" class="pill b"/><text x="942" y="145" text-anchor="middle" class="txt">pgvector</text></g>
+</g>
+<g><text x="45" y="226" class="label">CLOUD &amp; MLOPS</text><path d="M260 220H1150" class="rail c"/>
+<g><rect x="280" y="200" width="110" height="40" rx="20" class="pill c"/><text x="335" y="225" text-anchor="middle" class="txt">Azure ML</text></g>
+<g><rect x="410" y="200" width="145" height="40" rx="20" class="pill c"/><text x="482" y="225" text-anchor="middle" class="txt">Azure DevOps</text></g>
+<g><rect x="575" y="200" width="145" height="40" rx="20" class="pill c"/><text x="647" y="225" text-anchor="middle" class="txt">Fabric</text></g>
+<g><rect x="740" y="200" width="90" height="40" rx="20" class="pill c"/><text x="785" y="225" text-anchor="middle" class="txt">AWS</text></g>
+<g><rect x="850" y="200" width="125" height="40" rx="20" class="pill c"/><text x="912" y="225" text-anchor="middle" class="txt">Docker</text></g>
+</g>
+<g><text x="45" y="306" class="label">BACKEND</text><path d="M260 300H1150" class="rail d"/>
+<g><rect x="280" y="280" width="115" height="40" rx="20" class="pill d"/><text x="337" y="305" text-anchor="middle" class="txt">Python</text></g>
+<g><rect x="415" y="280" width="120" height="40" rx="20" class="pill d"/><text x="475" y="305" text-anchor="middle" class="txt">FastAPI</text></g>
+<g><rect x="555" y="280" width="110" height="40" rx="20" class="pill d"/><text x="610" y="305" text-anchor="middle" class="txt">Streamlit</text></g>
+<g><rect x="685" y="280" width="115" height="40" rx="20" class="pill d"/><text x="742" y="305" text-anchor="middle" class="txt">React</text></g>
+</g></svg>
